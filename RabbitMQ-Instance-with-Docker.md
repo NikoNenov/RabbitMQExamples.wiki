@@ -1,0 +1,1 @@
+RabbitMQ Instance with Docker
